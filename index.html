@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARwood — мебель на заказ в Армении: кухни, спальни, шкафы</title>
+  <meta name="description" content="Кухни, спальни, шкафы и мебель по вашему проекту. Мебельная мастерская ARwood, Армения. Пн–Сб 9:00–18:00.">
+  <meta name="theme-color" content="#faf6f0">
+  <link rel="icon" href="img/icon.png">
+  <link rel="preload" href="fonts/golos-text-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geologica-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261217zw">
+</head>
+<body>
+  <a class="skip" href="#catalog">Перейти к работам</a>
+
+  <header class="top">
+    <a class="logo" href="#home"><img src="img/logo-s.webp" alt="ARwood" width="271" height="300" decoding="async"></a>
+    <nav id="site-nav" aria-label="Разделы сайта">
+      <a href="#catalog">Работы</a>
+      <a href="#services">Услуги</a>
+      <a href="#wood">Древесина</a>
+      <a href="#about">О компании</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="Язык сайта" title="Язык сайта">RU</summary>
+      <div class="lang-menu">
+        <button type="button" data-lang="ru" title="Русский">RU</button>
+        <button type="button" data-lang="en" title="English">EN</button>
+        <button type="button" data-lang="hy" title="Հայերեն">ARM</button>
+      </div>
+    </details>
+    <div class="tools">
+      <a class="phone" href="tel:+37493329972" aria-label="+374 93 329 972"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+374 93 329 972</span></a>
+      <button type="button" class="burger" aria-label="Меню" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1><span>Мебель</span> <span>на заказ</span></h1>
+        <p>Мастерская ARwood — мебель на заказ<br> Более 36 лет в производстве мебели</p>
+        <div class="actions"><button type="button" class="btn" id="hero-ask">Оставить заявку</button></div>
+      </div>
+      <div class="hero-model">
+        <div id="stage" tabindex="0" role="group" aria-label="3D-модель комода-тумбы на ножках. Крутится мышью, пальцем или стрелками: вокруг и сверху">
+          <img class="fallback" src="img/hero-poster.webp" alt="Деревянная тумба на ножках с ребристыми фасадами" width="1321" height="918" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="head">
+        <h2 id="catalog-title">Наши работы</h2>
+        <p>Мебель, которую мы уже сделали. Нажмите на фото, чтобы рассмотреть.</p>
+      </div>
+      <div class="chips" id="work-chips" role="group" aria-label="Тип мебели"></div>
+      <div class="gallery-wrap">
+        <ul class="gallery" id="gallery"></ul>
+        <button type="button" class="gal-arrow prev" id="gal-prev" aria-label="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="gal-arrow next" id="gal-next" aria-label="Дальше"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="gallery-more">
+        <button type="button" class="btn ghost" id="work-more" hidden>Ещё</button>
+      </div>
+      <div class="gallery-foot">
+        <button type="button" class="btn" id="gallery-ask">Оставить заявку</button>
+      </div>
+      <p class="price-note">Стоимость рассчитаем по вашим размерам и материалам.</p>
+      <noscript><p>Чтобы увидеть работы, включите JavaScript.</p></noscript>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="head">
+        <h2 id="services-title">Услуги</h2>
+        <p>Что мы производим и делаем. Выберите раздел, чтобы узнать подробнее.</p>
+      </div>
+      <ul class="cards-3">
+        <li class="service">
+          <img src="img/works/s/kitchen.webp" alt="Кухни на заказ" width="900" height="600" loading="lazy" decoding="async">
+          <div><h3><a class="open-service" href="#service-kitchen">Кухни на заказ</a></h3><p>Кухонная мебель по вашим размерам: фасады, столешницы, витрины.</p></div>
+        </li>
+        <li class="service">
+          <img src="img/works/s/bedroom.webp" alt="Спальни" width="900" height="600" loading="lazy" decoding="async">
+          <div><h3><a class="open-service" href="#service-bedroom">Спальни</a></h3><p>Кровати, тумбы и туалетные столики для спальни.</p></div>
+        </li>
+        <li class="service">
+          <img src="img/works/s/wardrobe.webp" alt="Шкафы и прихожие" width="900" height="600" loading="lazy" decoding="async">
+          <div><h3><a class="open-service" href="#service-wardrobe">Шкафы и прихожие</a></h3><p>Распашные и встроенные шкафы, мебель для прихожей.</p></div>
+        </li>
+        <li class="service">
+          <img src="img/works/s/stairs.webp" alt="Мебель под лестницей" width="900" height="600" loading="lazy" decoding="async">
+          <div><h3><a class="open-service" href="#service-stairs">Мебель под лестницей</a></h3><p>Шкафы и ящики, встроенные в пространство под лестницей.</p></div>
+        </li>
+        <li class="service">
+          <img src="img/works/s/bath.webp" alt="Мебель для ванной" width="900" height="600" loading="lazy" decoding="async">
+          <div><h3><a class="open-service" href="#service-bath">Мебель для ванной</a></h3><p>Шкафы и тумбы с умывальником по размерам ванной.</p></div>
+        </li>
+        <li class="service">
+          <img src="img/works/s/custom.webp" alt="Мебель по проекту" width="900" height="600" loading="lazy" decoding="async">
+          <div><h3><a class="open-service" href="#service-custom">Мебель по проекту</a></h3><p>Проектирование, замеры и изготовление по вашему эскизу.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="process" id="process" aria-labelledby="process-title">
+      <div class="head">
+        <h2 id="process-title">Как мы работаем</h2>
+        <p>От звонка до готовой мебели. Всё по вашим размерам.</p>
+      </div>
+      <ol class="flow">
+        <li><h3>Заявка</h3><p>Позвоните или напишите нам и расскажите, что нужно.</p></li>
+        <li><h3>Замер</h3><p>Уточняем размеры помещения и пожелания.</p></li>
+        <li><h3>Проект и эскиз</h3><p>Подбираем материалы и внешний вид, согласуем проект и цену.</p></li>
+        <li><h3>Изготовление</h3><p>Делаем мебель на собственном производстве и называем сроки.</p></li>
+        <li><h3>Получение</h3><p>Забираете мебель или договариваетесь о доставке и установке.</p></li>
+      </ol>
+      <div class="flow-cta"><a class="btn" href="#contacts">Оставить заявку</a></div>
+    </section>
+
+    <section class="wood" id="wood" aria-labelledby="wood-title">
+      <div class="head">
+        <h2 id="wood-title">Древесина</h2>
+        <p>Породы дерева для вашей мебели. Нажмите на карточку: расскажем про плюсы и минусы каждой.</p>
+      </div>
+      <ul class="wood-grid" id="wood-grid"></ul>
+      <p class="price-note">Цвет и рисунок у каждой доски свои: точный образец подберём при заказе.</p>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-text">
+        <h2 id="about-title">О компании</h2>
+        <p class="lead">ARwood — мебельная мастерская: современный дизайн, проектирование и изготовление мебели под интерьер каждого дома.</p>
+        <p>Мы делаем кухни, спальни, шкафы, мебель для прихожей, гостиной и ванной, а также двери, мебель для детских комнат, кафе и офисов.</p>
+        <p>Более 36 лет в производстве мебели. Мастерская находится в селе Воскеваз, заказы принимаем в Ереване и по телефону.</p>
+      </div>
+      <ul class="facts">
+          <li><b>36+</b><span>лет в производстве мебели</span></li>
+          <li><b>Своё</b><span>производство в селе Воскеваз</span></li>
+          <li><b>По размерам</b><span>делаем мебель под ваше помещение</span></li>
+          <li><b>Резьба</b><span>армянских орнаментов на мебели</span></li>
+        </ul>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="head"><h2 id="faq-title">Вопросы и ответы</h2></div>
+      <div class="questions">
+        <details><summary>Где вы находитесь и когда работаете?</summary><p>Ереван, улица Арзуманяна, 16/4. Производство в селе Воскеваз, улица Маштоца, 25. Пн–Сб с 9:00 до 18:00.</p></details>
+        <details><summary>Можно заказать мебель по своим размерам?</summary><p>Да, делаем стандартную мебель и по индивидуальному проекту. Позвоните и расскажите, что вам нужно.</p></details>
+        <details><summary>Из какого дерева можно заказать мебель?</summary><p>Породу выбираете вы: плюсы и минусы дуба, ореха, вишни, вяза, тика и других смотрите в разделе «Древесина». Подскажем по телефону, что лучше для вашей комнаты.</p></details>
+        <details><summary>Сколько стоит мебель?</summary><p>Цена зависит от размеров, материалов и фурнитуры. Позвоните или оставьте заявку, и мы рассчитаем стоимость.</p></details>
+        <details><summary>Что ещё вы производите?</summary><p>Двери, мебель для детских комнат, мебель для кафе, баров и ресторанов, офисную мебель и компьютерные столы. Делаем проект и замеры, а также резьбу армянских орнаментов на мебели.</p></details>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="where">
+        <h2 id="contacts-title">Где мы находимся</h2>
+        <dl>
+          <div><dt>Ереван</dt><dd>улица Арзуманяна, 16/4</dd></div>
+          <div><dt>Производство</dt><dd>село Воскеваз, улица Маштоца, 25</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+37493329972">+374 93 329 972</a><br><a href="tel:+37499078787">+374 99 078 787</a><br>WhatsApp и Viber</dd></div>
+          <div><dt>Часы работы</dt><dd>Пн–Сб, 9:00–18:00</dd></div>
+        </dl>
+        <p class="socials-title">Мы в сети</p>
+        <ul class="socials">
+          <li><a href="https://www.facebook.com/arwooddesign" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.200-.1-2.300-.1-2.300 0-3.800 1.400-3.800 3.900v2.300H7.900v3h2.600V21z"/></svg><span><b>Facebook</b><small>arwooddesign</small></span></a></li>
+          <li><a href="https://www.instagram.com/_arwood/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="17.200" cy="6.800" r="1.100"/></svg><span><b>Instagram</b><small>@_arwood</small></span></a></li>
+          <li><a href="https://wa.me/37493329972" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.200a8.800 8.800 0 0 0-7.500 13.400L3.200 20.800l4.300-1.100A8.800 8.800 0 1 0 12 3.200zm0 1.700a7.100 7.100 0 1 1-3.700 13.200l-.3-.2-2.500.6.700-2.400-.2-.3A7.100 7.100 0 0 1 12 4.900zm-3 3.300c-.2 0-.5.100-.7.400-.3.300-.9.900-.9 2.100s.9 2.400 1 2.600c.1.200 1.800 2.800 4.400 3.800 2.200.9 2.600.7 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.2-1.200-.1-.1-.2-.2-.5-.3l-1.600-.8c-.2-.1-.4-.1-.6.100l-.7.900c-.1.200-.3.200-.5.100-.3-.1-1-.4-1.900-1.200-.7-.6-1.200-1.400-1.300-1.600-.1-.2 0-.4.100-.5l.4-.5c.1-.2.200-.3.200-.5.100-.2 0-.4 0-.5l-.7-1.700c-.2-.4-.4-.4-.5-.4z"/></svg><span><b>WhatsApp</b><small>+374 93 329 972</small></span></a></li>
+        </ul>
+        <a class="route" href="https://www.google.com/maps/search/?api=1&query=Arzumanyan+16%2F4%2C+Yerevan" target="_blank" rel="noopener">Построить маршрут</a>
+      </div>
+      <div class="map"><button type="button" class="map-load" aria-label="Ереван, улица Арзуманяна, 16/4" data-src="https://maps.google.com/maps?q=Arzumanyan%2016%2F4%2C%20Yerevan&z=15&hl=ru&output=embed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.500-5.800-6.500-11a6.500 6.500 0 0 1 13 0c0 5.200-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.400"/></svg><b>Показать карту</b><small>Ереван, улица Арзуманяна, 16/4</small></button></div>
+      <form id="request" novalidate>
+        <h3>Заявка на изготовление мебели</h3>
+        <label>Ваше имя<input name="name" autocomplete="name" required></label>
+        <label>Телефон<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <label class="wide">Тип мебели
+          <select name="kind">
+            <option value="">Не выбрано</option>
+            <option>Кухня</option>
+            <option>Спальня</option>
+            <option>Гостиная или прихожая</option>
+            <option>Шкаф или стеллаж</option>
+            <option>Мебель для ванной</option>
+            <option>Мебель под лестницей</option>
+            <option>Офис или бизнес</option>
+            <option>Другое</option>
+          </select>
+        </label>
+        <label class="wide">Что вам нужно<textarea name="what" rows="3" placeholder="Например: шкаф в прихожую 2 метра"></textarea></label>
+        <button class="btn" type="submit">Отправить заявку в WhatsApp</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <main class="service-page" id="service-page" hidden>
+    <a class="back-link" href="#services" aria-label="Все услуги" title="Все услуги"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <div class="sp-body">
+      <div class="sp-text">
+<article data-service="kitchen" hidden><div class="sp-main">
+          <img src="img/works/kitchen.webp" alt="Кухни на заказ" width="1200" height="800" loading="lazy" decoding="async">
+          <h1 tabindex="-1">Кухни на заказ</h1>
+          <p class="lead">Кухонная мебель ARwood по вашим размерам.</p>
+          <a class="btn ask ask-top" href="#contacts">Оставить заявку</a>
+          <p>Делаем кухни в классическом и современном стиле: светлые и тёмные фасады, верхние шкафы со стеклом, столешницы и встроенная техника.</p></div>
+<div class="sp-more">
+          <h2>Что у нас есть</h2><ul><li>Прямые и угловые кухни</li><li>Фасады с филёнкой и витринами</li><li>Кухни со встроенной техникой</li></ul>
+          <h2>Что вы выбираете</h2><ul><li>Размеры и планировку</li><li>Цвет и материал фасадов</li><li>Столешницу и фурнитуру</li></ul>
+          <h2>Как заказать</h2><p>Позвоните или оставьте заявку: уточним размеры, подготовим эскиз и назовём цену.</p></div>
+        </article>
+        <article data-service="bedroom" hidden><div class="sp-main">
+          <img src="img/works/bedroom.webp" alt="Спальни" width="1200" height="800" loading="lazy" decoding="async">
+          <h1 tabindex="-1">Спальни</h1>
+          <p class="lead">Кровати, тумбы и туалетные столики для спальни.</p>
+          <a class="btn ask ask-top" href="#contacts">Оставить заявку</a>
+          <p>Подбираем мебель для спальни в одном стиле: мягкие кровати, тумбы с рифлёными фасадами, комоды и столики.</p></div>
+<div class="sp-more">
+          <h2>Что у нас есть</h2><ul><li>Кровати с мягким изголовьем</li><li>Прикроватные тумбы и комоды</li><li>Туалетные столики</li></ul>
+          <h2>Что вы выбираете</h2><ul><li>Размер кровати</li><li>Цвет и отделку фасадов</li><li>Ручки и фурнитуру</li></ul>
+          <h2>Как заказать</h2><p>Позвоните и расскажите о комнате: предложим решение и назовём цену.</p></div>
+        </article>
+        <article data-service="wardrobe" hidden><div class="sp-main">
+          <img src="img/works/wardrobe.webp" alt="Шкафы и прихожие" width="1200" height="800" loading="lazy" decoding="async">
+          <h1 tabindex="-1">Шкафы и прихожие</h1>
+          <p class="lead">Распашные и встроенные шкафы, мебель для прихожей.</p>
+          <a class="btn ask ask-top" href="#contacts">Оставить заявку</a>
+          <p>Делаем шкафы по размеру помещения: угловые, до потолка, с банкеткой и открытыми полками.</p></div>
+<div class="sp-more">
+          <h2>Что у нас есть</h2><ul><li>Угловые и распашные шкафы</li><li>Встроенные шкафы до потолка</li><li>Шкафы с банкеткой для прихожей</li></ul>
+          <h2>Что вы выбираете</h2><ul><li>Размеры и планировку</li><li>Цвет и фактуру фасадов</li><li>Ручки и внутреннее наполнение</li></ul>
+          <h2>Как заказать</h2><p>Оставьте заявку или позвоните: сделаем замер и подготовим проект.</p></div>
+        </article>
+        <article data-service="stairs" hidden><div class="sp-main">
+          <img src="img/works/stairs.webp" alt="Мебель под лестницей" width="1200" height="800" loading="lazy" decoding="async">
+          <h1 tabindex="-1">Мебель под лестницей</h1>
+          <p class="lead">Шкафы и ящики, встроенные в пространство под лестницей.</p>
+          <a class="btn ask ask-top" href="#contacts">Оставить заявку</a>
+          <p>Используем пространство под лестницей для хранения: распашные шкафы и выдвижные ящики по размеру маршей.</p></div>
+<div class="sp-more">
+          <h2>Что у нас есть</h2><ul><li>Распашные шкафы под лестницей</li><li>Выдвижные ящики в ступенях</li><li>Фасады с филёнкой</li></ul>
+          <h2>Что вы выбираете</h2><ul><li>Размеры по замеру</li><li>Цвет и отделку</li><li>Ручки и фурнитуру</li></ul>
+          <h2>Как заказать</h2><p>Позвоните нам: приедем на замер и подготовим проект.</p></div>
+        </article>
+        <article data-service="bath" hidden><div class="sp-main">
+          <img src="img/works/bath.webp" alt="Мебель для ванной" width="1200" height="800" loading="lazy" decoding="async">
+          <h1 tabindex="-1">Мебель для ванной</h1>
+          <p class="lead">Шкафы и тумбы с умывальником по размерам ванной.</p>
+          <a class="btn ask ask-top" href="#contacts">Оставить заявку</a>
+          <p>Делаем мебель для ванной комнаты: подвесные шкафы с подсветкой, тумбы с умывальником и высокие пеналы.</p></div>
+<div class="sp-more">
+          <h2>Что у нас есть</h2><ul><li>Шкафы с подсветкой</li><li>Тумбы с умывальником</li><li>Высокие пеналы</li></ul>
+          <h2>Что вы выбираете</h2><ul><li>Размеры по замеру</li><li>Цвет и отделку фасадов</li><li>Подсветку и фурнитуру</li></ul>
+          <h2>Как заказать</h2><p>Позвоните и расскажите о ванной комнате: подберём решение и назовём цену.</p></div>
+        </article>
+        <article data-service="custom" hidden><div class="sp-main">
+          <img src="img/works/custom.webp" alt="Мебель по проекту" width="1200" height="800" loading="lazy" decoding="async">
+          <h1 tabindex="-1">Мебель по проекту</h1>
+          <p class="lead">Проектирование, замеры и изготовление по вашему эскизу.</p>
+          <a class="btn ask ask-top" href="#contacts">Оставить заявку</a>
+          <p>Если нужной модели нет, спроектируем и изготовим мебель по вашему проекту: от замера до установки.</p></div>
+<div class="sp-more">
+          <h2>Что у нас есть</h2><ul><li>Проект и замеры мебели</li><li>Мебель для детских комнат и гостиных</li><li>Резьба армянских орнаментов из ореха</li></ul>
+          <h2>Что вы выбираете</h2><ul><li>Размеры и материалы</li><li>Цвет и фурнитуру</li></ul>
+          <h2>Как заказать</h2><p>Расскажите, что вам нужно, и мы предложим решение и назовём цену.</p></div>
+        </article>
+        <h2>Как купить</h2>
+        <ol class="steps">
+          <li><h3>Заявка</h3><p>Позвоните или напишите нам и расскажите, что нужно.</p></li>
+          <li><h3>Размеры и эскиз</h3><p>Уточняем размеры, материалы и внешний вид.</p></li>
+          <li><h3>Изготовление</h3><p>Делаем мебель на собственном производстве и называем сроки.</p></li>
+          <li><h3>Получение</h3><p>Забираете мебель или договариваетесь о доставке.</p></li>
+        </ol>
+        <a class="btn ask ask-end" href="#contacts">Оставить заявку</a>
+      </div>
+      <aside class="sp-side">
+        <p>ARwood, Армения</p>
+        <dl>
+          <div><dt>Телефон</dt><dd><a class="sp-phone" href="tel:+37493329972">+374 93 329 972</a></dd></div>
+          <div><dt>Адрес</dt><dd>Ереван, улица Арзуманяна, 16/4</dd></div>
+          <div><dt>Часы работы</dt><dd>Пн–Сб, 9:00–18:00</dd></div>
+        </dl>
+        <a class="btn ask" href="#contacts">Оставить заявку</a>
+      </aside>
+    </div>
+  </main>
+
+  
+
+  <footer>
+    <p><strong>ARwood</strong> Мебельная мастерская, Армения</p>
+    <a href="#home">Наверх</a>
+  </footer>
+
+  <dialog id="work" aria-labelledby="work-name">
+    <div class="p-top">
+      <p id="work-cat"></p>
+      <button type="button" class="close" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="work-view">
+      <div class="work-photo">
+        <img id="work-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="1080" height="1080">
+        <button type="button" class="nav prev" id="work-prev" aria-label="Предыдущая работа"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="nav next" id="work-next" aria-label="Следующая работа"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="work-info">
+        <h2 id="work-name"></h2>
+        <p id="work-text" class="lead"></p>
+        <p id="work-more-text"></p>
+        <ul id="work-stats" class="work-stats"></ul>
+        <p class="price-note">Стоимость рассчитаем по вашим размерам и материалам.</p>
+        <button type="button" class="btn" id="work-ask">Оставить заявку</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="ask-dialog" aria-labelledby="ask-title">
+    <button type="button" class="close" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <form id="ask-form" novalidate>
+      <h3 id="ask-title">Заявка на изготовление мебели</h3>
+      <label class="wide">Ваше имя<input name="name" autocomplete="name" required></label>
+      <label class="wide">Телефон<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      <label class="wide">Что вам нужно<textarea name="what" rows="2" placeholder="Например: шкаф в прихожую 2 метра"></textarea></label>
+      <label class="wide consent"><input type="checkbox" name="consent" required><span>Я разрешаю обработку моих персональных данных</span></label>
+      <button class="btn" type="submit">Отправить заявку в WhatsApp</button>
+      <p class="status" role="status"></p>
+    </form>
+  </dialog>
+
+  <dialog id="wood-dialog" aria-labelledby="wood-name-d">
+    <div class="p-top">
+      <p>Древесина</p>
+      <button type="button" class="close" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="wood-view">
+      <div class="wood-left">
+      <div class="wood-photo">
+        <img id="wood-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="837" height="1300" tabindex="0" aria-label="Фото древесины: колесо мыши приближает">
+      </div>
+      <div class="wood-use-text">
+        <h3>Какую мебель делают и почему</h3>
+        <p id="wood-use"></p>
+      </div>
+      </div>
+      <div class="wood-right">
+      <div class="wood-info">
+        <h2 id="wood-name-d"><span id="wood-name"></span> <small id="wood-latin"></small></h2>
+        <p class="lead" id="wood-text"></p>
+        <div class="wood-rate" id="wood-rate"></div>
+        <div class="proscons">
+          <section><h3>Плюсы в мебели</h3><ul id="wood-pros"></ul></section>
+          <section><h3>Минусы</h3><ul id="wood-cons"></ul></section>
+        </div>
+        <p class="best"><b>Лучше всего подходит:</b> <span id="wood-best"></span></p>
+      </div>
+      <figure class="wood-example">
+        <img id="wood-example" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="1100" height="952" loading="lazy">
+      </figure>
+      </div>
+    </div>
+    <button type="button" class="wood-side prev" id="wood-prev" aria-label="Предыдущая порода"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="wood-side next" id="wood-next" aria-label="Следующая порода"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </dialog>
+
+  <script src="js/i18n.js?v=20261217zw"></script>
+  <script src="js/works.js?v=20261217zw"></script>
+  <script src="js/wood.js?v=20261217zw"></script>
+  <script src="js/app.js?v=20261217zw"></script>
+  <script>
+    // 3D грузится после того, как страница уже показана и отвечает на нажатия
+    addEventListener('load', () => {
+      const go = () => {
+        const s = document.createElement('script');
+        // при открытии файла прямо с диска (file://) браузер не даёт подгружать модель отдельным файлом, поэтому там версия со вшитой моделью
+        s.src = (location.protocol === 'file:' ? 'js/hero3d.inline.js?v=20261217zw' : 'js/hero3d.js?v=20261217zw');
+        document.body.append(s);
+      };
+      // ждём, пока браузер освободится после первой отрисовки: страница сначала отвечает на касания, потом поднимается 3D
+      if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 2000 }); else setTimeout(go, 200);
+    });
+  </script>
+</body>
+</html>
